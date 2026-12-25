@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#add2e4" />
+  <title>Mi regalo especial</title>
+  <link rel="icon" type="image/png" href="/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="sky-glow" aria-hidden="true"></div>
+  <div class="snow" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Inicio">♡ <span> Un pequeño regalo</span></a>
+    <span class="top-note">hecho con mucho cariño</span>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span>✨</span>Deseo una navidad contigo<span>✨</span></div>
+      <h1>Una Navidad de<em> amor</em><br>para ti</h1>
+      <br>
+      <p class="intro">Preparé algunos regalitos para ti.<br>Ábrelos con calma, hay un pedacito de mi corazón en cada uno.</p>
+      <div class="hero-divider"><span>♡</span></div>
+    </section>
+
+    <section class="christmas-scene" aria-label="Escena navideña">
+      <div class="hanging-star">✦</div>
+      <div class="tree-wrap">
+        <div class="tree-star">★</div>
+        <div class="tree-layer layer-one"></div>
+        <div class="tree-layer layer-two"></div>
+        <div class="tree-layer layer-three"></div>
+        <div class="tree-trunk"></div>
+        <span class="ornament o1">●</span><span class="ornament o2">●</span>
+        <span class="ornament o3">●</span><span class="ornament o4">●</span>
+        <span class="ornament o5">●</span><span class="ornament o6">●</span>
+        <span class="tree-light l1">✧</span><span class="tree-light l2">✧</span>
+        <span class="tree-light l3">✧</span>
+      </div>
+      <div class="scene-caption">Que la magia de esta noche puedas disfrutarlo en familia</div>
+      <div class="ground-glow"></div>
+    </section>
+
+    <section class="gifts-section" id="regalos">
+      <div class="section-heading">
+        <span class="tiny-label">PARA TI MI HERMOSA SEÑORITA</span>
+        <h2>Hay algo para ti <span>♡</span></h2>
+        <p>Cada regalo esta lleno de sorpresas para ti.</p>
+      </div>
+      <div class="gift-grid">
+        <button class="gift-card" data-gift="letter" aria-label="Abrir una carta">
+          <span class="gift-number">01</span><span class="gift-box pink"><i></i><b></b><span class="bow">♡</span></span>
+          <strong>Unas palabras</strong><small>Un pequeño mensaje</small>
+        </button>
+        <button class="gift-card" data-gift="photos" aria-label="Abrir recuerdos">
+          <span class="gift-number">02</span><span class="gift-box blue"><i></i><b></b><span class="bow">✧</span></span>
+          <strong>Nuestros recuerdos</strong><small>Momentos que guardo en mi corazón</small>
+        </button>
+        <button class="gift-card" data-gift="flowers" aria-label="Abrir flores">
+          <span class="gift-number">03</span><span class="gift-box rose"><i></i><b></b><span class="bow">❀</span></span>
+          <strong>Unas flores</strong><small>Te las mereces preciosa</small>
+        </button>
+        <button class="gift-card" data-gift="video" aria-label="Abrir un video">
+          <span class="gift-number">04</span><span class="gift-box lavender"><i></i><b></b><span class="bow">▶</span></span>
+          <strong>Un momento especial</strong><small>Un video para ti</small>
+        </button>
+        <button class="gift-card" data-gift="songs" aria-label="Abrir nuestras canciones">
+          <span class="gift-number">05</span><span class="gift-box mint"><i></i><b></b><span class="bow">♫</span></span>
+          <strong>Nuestras canciones</strong><small>Melodías que se sienten en el alma</small>
+        </button>
+        <button class="gift-card" data-gift="wish" aria-label="Abrir un deseo">
+          <span class="gift-number">06</span><span class="gift-box gold"><i></i><b></b><span class="bow">☾</span></span>
+          <strong>Un deseo de Navidad</strong><small>Para nuestro futuro</small>
+        </button>
+      </div>
+      <p class="bottom-note"> <span>♡ </span>Gracias Mi Yaki - Tu eres mi regalo de Navidad <span> ♡</span></p>
+    </section>
+  </main>
+
+  <footer> <span>♥</span> Con mucho amor, para mi unico y mas grande amor <span>♥</span></footer>
+
+  <div class="modal" id="giftModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close></div>
+    <article class="modal-panel">
+      <button class="close-modal" data-close aria-label="Cerrar">×</button>
+      <div class="modal-sparkle">✦ Feliz Navidad Amor ✦</div>
+      <div id="modalContent"></div>
+    </article>
+  </div>
+</body>
+</html>
